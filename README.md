@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Setup.exe"><b>⬇️ Windows</b></a> ·
+  <a href="https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Mac.dmg"><b>⬇️ Mac</b></a> ·
   <a href="https://apps.microsoft.com/detail/9n8hbr1cn6mn?hl=fr-FR&gl=FR">Microsoft Store</a> ·
   <a href="https://apps.apple.com/app/medrasti/id6752661073">iPhone / iPad</a> ·
   <a href="https://play.google.com/store/apps/details?id=com.nzamk.madrasty">Android</a>
@@ -22,9 +23,11 @@ Medrasti est l'application des élèves en Mauritanie : cours vidéo, cours en d
 | Système | Téléchargement |
 |---|---|
 | Windows 10 et 11 | [Medrasti-Setup.exe](https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Setup.exe) ou [Microsoft Store](https://apps.microsoft.com/detail/9n8hbr1cn6mn?hl=fr-FR&gl=FR) |
-| Mac | Bientôt disponible |
+| Mac (Intel et Apple Silicon) | [Medrasti-Mac.dmg](https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Mac.dmg) |
 
 **Installation sur Windows :** ouvre `Medrasti-Setup.exe`. Si Windows affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires », puis « Exécuter quand même ». La version du Microsoft Store n'affiche pas ce message.
+
+**Installation sur Mac :** ouvre `Medrasti-Mac.dmg`, puis glisse Medrasti dans le dossier Applications.
 
 Connecte-toi avec le numéro de téléphone et le mot de passe de ton compte Medrasti.
 
@@ -42,7 +45,7 @@ Connecte-toi avec le numéro de téléphone et le mot de passe de ton compte Med
 
 **ويندوز 10 و 11:** [تحميل مباشر](https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Setup.exe) أو من [Microsoft Store](https://apps.microsoft.com/detail/9n8hbr1cn6mn?hl=fr-FR&gl=FR)
 
-**ماك:** قريباً
+**ماك (Intel و Apple Silicon):** [تحميل مباشر](https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Mac.dmg)، ثم اسحب Medrasti إلى مجلد Applications
 
 إذا ظهرت رسالة حماية من ويندوز عند التثبيت، اضغط «مزيد من المعلومات» ثم «التشغيل على أي حال». سجّل الدخول برقم هاتف حسابك في مدرستي وكلمة المرور.
 
@@ -52,7 +55,7 @@ Connecte-toi avec le numéro de téléphone et le mot de passe de ton compte Med
 
 Medrasti is the learning app for students in Mauritania: video lessons with offline downloads, live classes, a library and quizzes, following the Mauritanian curriculum.
 
-**Windows 10 and 11:** [direct download](https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Setup.exe) or [Microsoft Store](https://apps.microsoft.com/detail/9n8hbr1cn6mn?hl=en-US&gl=US). **Mac:** coming soon.
+**Windows 10 and 11:** [direct download](https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Setup.exe) or [Microsoft Store](https://apps.microsoft.com/detail/9n8hbr1cn6mn?hl=en-US&gl=US). **Mac (Intel and Apple Silicon):** [direct download](https://github.com/MedAhmed01/medrasti-desktop/releases/latest/download/Medrasti-Mac.dmg), then drag Medrasti into Applications.
 
 If Windows shows a protection message, choose "More info", then "Run anyway". Sign in with your Medrasti phone number and password.
 
